@@ -8,8 +8,8 @@ if (code) {
     body: new URLSearchParams({
       grant_type: "authorization_code",
       client_id: "83f3d48e5f0391f5549a2edada207b69",
-      /* redirect_uri: "https://withmyload-create.github.io/auth-demo/kakao-callback.html", */
-      redirect_uri: "https://127.0.0.1:5500/kakao-callback.html",
+      redirect_uri: "https://withmyload-create.github.io/auth-demo/kakao-callback.html",
+      /* redirect_uri: "https://127.0.0.1:5500/kakao-callback.html", */
       code: code,
     }),
   })
@@ -32,7 +32,7 @@ if (code) {
       localStorage.setItem("isLoggedIn", "true");
 
       // index로 이동
-      window.location.href = "../index.html";  // 또는 index.html
+      window.location.href = "index.html";  // 또는 index.html
     })
     .catch((err) => {
       console.error("카카오 로그인 실패", err);
